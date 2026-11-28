@@ -2,7 +2,7 @@ import os
 os.system("cls")
 
 
-produtos = ["Cebolinha", "Computador", "Iphone", "Privada", "Pão"]
+produtos = ["Cebolinha", "Computador", "Iphone", "Bizarro", "Privada", "Pão", "Pedro", "Gustavo", "Papagaio", "Pimenta", "Lancheira"]
 
 produto = input("Digite o nome do produto: ")
 

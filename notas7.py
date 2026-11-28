@@ -22,7 +22,7 @@ for contador in range(quantidade):
     notas.append(media)
 
 print()
-print("===== RESULTADO =====")
+print("===== RESULTADOS =====")
 
 for indice in range(len(nomes)):
 

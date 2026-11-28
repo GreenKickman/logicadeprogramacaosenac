@@ -4,7 +4,7 @@ import os
 opcoes = ["pedra 🪨", "papel 📄", "tesoura ✂️"]
 
 while True:
-    os.system("cls")  # No Linux/macOS use "clear"
+    os.system("cls")
 
     print("=== PEDRA, PAPEL OU TESOURA ===")
     print("1 - Pedra 🪨")
@@ -45,4 +45,4 @@ while True:
     else:
         print("\n Você perdeu!")
 
-    input("\nPressione Enter para jogar novamente...")
+    input("\nAperte Enter para jogar novamente...")
